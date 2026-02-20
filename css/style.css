@@ -1,3 +1,12 @@
+:root {
+    --button-primary-color: #BF0101;
+    --button-secondary-color: #B81515;
+
+    
+    --text-primary-color: #222222;
+    --text-secondary-color: #FFFFFF;
+}
+
 /* Reset */
 * {
     margin: 0;
